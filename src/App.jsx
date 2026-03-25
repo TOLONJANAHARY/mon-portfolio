@@ -1,4 +1,5 @@
 import { motion } from 'framer-motion'
+import domPhoto from './assets/dom.jpg'
 
 function App() {
   return (
@@ -19,7 +20,7 @@ function App() {
       <section className="hero">
         <div className="hero-content">
           <motion.img 
-            src="/src/assets/dom.jpg" 
+            src={domPhoto} 
             alt="Ma photo"
             className="hero-photo"
             initial={{ opacity: 0, scale: 0.8 }}
